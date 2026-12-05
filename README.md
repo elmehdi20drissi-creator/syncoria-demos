@@ -1,0 +1,15 @@
+# Syncoria demos
+
+Free demo versions of the Syncoria web apps sold on Etsy. Demos only: nothing is saved, and the full apps are never in this repository.
+
+Each folder is one Vercel project (Settings > Git > connect this repo, Root Directory = the folder, Framework Preset = Other):
+
+| Folder | Vercel project | Live demo |
+|---|---|---|
+| `glow-era/` | glow-era-test | https://glow-era-test.vercel.app |
+| `second-brain-quest/` | second-brain-quest-vercel-demo-2 | https://second-brain-quest-vercel-demo-2.vercel.app |
+| `classly/` | classly-demo-six | https://classly-demo-six.vercel.app |
+| `life-money-os/` | life-money-os-demo | https://life-money-os-demo.vercel.app |
+| `penny-garden/` | penny-garden | https://penny-garden.vercel.app |
+
+A push to `main` redeploys every connected demo whose folder changed.
