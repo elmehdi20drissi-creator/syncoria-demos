@@ -13,3 +13,6 @@ Each folder is one Vercel project (Settings > Git > connect this repo, Root Dire
 | `penny-garden/` | penny-garden-demo | https://penny-garden-demo.vercel.app |
 
 A push to `main` redeploys every connected demo whose folder changed.
+
+## Pinterest tracking
+Add `?src=pinterest` to a demo link (for example `https://glow-era-test.vercel.app/?src=pinterest`). The demo then shows coupon **SYNCOPIN** instead of **SYNCOTEST** (and Second Brain Quest's buy link pre-fills SYNCOPIN). The choice is kept for the browser tab, so it survives a reload. On Etsy, sales with SYNCOPIN = buyers who came from Pinterest through a demo.
