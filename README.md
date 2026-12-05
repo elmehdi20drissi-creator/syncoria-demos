@@ -10,6 +10,6 @@ Each folder is one Vercel project (Settings > Git > connect this repo, Root Dire
 | `second-brain-quest/` | second-brain-quest-vercel-demo-2 | https://second-brain-quest-vercel-demo-2.vercel.app |
 | `classly/` | classly-demo-six | https://classly-demo-six.vercel.app |
 | `life-money-os/` | life-money-os-demo | https://life-money-os-demo.vercel.app |
-| `penny-garden/` | penny-garden | https://penny-garden.vercel.app |
+| `penny-garden/` | penny-garden-demo | https://penny-garden-demo.vercel.app |
 
 A push to `main` redeploys every connected demo whose folder changed.
