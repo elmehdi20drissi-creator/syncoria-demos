@@ -11,8 +11,12 @@ Each folder is one Vercel project (Settings > Git > connect this repo, Root Dire
 | `classly/` | classly-demo-six | https://classly-demo-six.vercel.app |
 | `life-money-os/` | life-money-os-demo | https://life-money-os-demo.vercel.app |
 | `penny-garden/` | penny-garden-demo | https://penny-garden-demo.vercel.app |
+| `pop-quest/` | pop-quest-demo (to create) | https://pop-quest-demo.vercel.app |
 
 A push to `main` redeploys every connected demo whose folder changed.
 
 ## Pinterest tracking
 Add `?src=pinterest` to a demo link (for example `https://glow-era-test.vercel.app/?src=pinterest`). The demo then shows coupon **SYNCOPIN** instead of **SYNCOTEST** (and Second Brain Quest's buy link pre-fills SYNCOPIN). The choice is kept for the browser tab, so it survives a reload. On Etsy, sales with SYNCOPIN = buyers who came from Pinterest through a demo.
+
+## Pop Quest demo links
+Theme: `?theme=daffodil|candy|skies|pool|night`. Etsy listing for the buy button: `?l=LISTING_ID` (until the default link in `pop-quest/index.html` is set to the real listing).
