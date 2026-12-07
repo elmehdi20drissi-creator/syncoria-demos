@@ -1423,7 +1423,6 @@ function vHomeRetro(){
  <form class="rdump" data-form="dump">${ic('brain')}<input type="text" id="dumpIn" placeholder="${tr('Brain dump anything… a to-do, an idea, a worry')}" autocomplete="off" aria-label="Brain dump"><button class="btn c-pink">${ic('plus')}${tr('Dump it')}</button></form>
  ${S.dump.length?`<div class="dumpl rdumpl ${UI.dumpAll?'open':''}" style="margin-top:-4px">${(UI.dumpAll?S.dump:S.dump.slice(0,3)).map(d=>`<span class="dchip"><span>${esc(d.text)}</span><button data-act="dq" data-id="${d.id}" title="Make it a quest" aria-label="Make it a quest">${ic('target')}</button><button data-act="dedit" data-id="${d.id}" title="${tr('Edit')}" aria-label="${tr('Edit')}">${ic('pen')}</button><button data-act="ds" data-id="${d.id}" title="Sorted" aria-label="Mark sorted">${ic('check')}</button></span>`).join('')}${S.dump.length>3?`<button class="btn sm ghost" data-act="dumpall">${UI.dumpAll?tr('Show less'):tr('Show all ({n})',{n:S.dump.length})}</button>`:''}</div>`:''}
  <div class="rhome"><div class="col">
-  ${now}
   ${hero?hero[0]:''}
   <div class="rstats">
    ${st('sun','target',qWeek,tr('Quests done this week'),'quests')}
@@ -1431,6 +1430,7 @@ function vHomeRetro(){
    ${st('sky','timer',tr('{n} min',{n:fWeek}),tr('Focus this week'),'focus')}
    ${st('coral','sun',showedUp(),tr('Days you showed up this month'),'stats')}
   </div>
+  ${now}
   <div class="card"><div class="card-h c-sun"><span class="tag">${ic('star')}</span><div class="grow"><h3>Today's Top 3</h3><p>Three things, each with its first tiny step. Everything else can wait.</p></div><button class="btn sm ghost" data-act="go" data-v="quests">All quests</button></div>
    ${top.length?top.map(questCard).join(''):`<div class="empty">${buddy(3,80)}No Top 3 yet. Tap the star on any quest to pick it.</div>`}
    <button class="btn ghost" data-act="qnew" style="margin-top:12px">${ic('plus')}${tr('New quest')}</button>
